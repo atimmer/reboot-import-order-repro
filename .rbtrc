@@ -1,0 +1,3 @@
+generate api/
+generate --react=api/
+generate --nodejs=api/
